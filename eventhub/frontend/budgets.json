@@ -1,0 +1,6 @@
+[
+  {
+    "path": "dist/assets/*.js",
+    "threshold": "200 KB"
+  }
+]

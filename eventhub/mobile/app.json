@@ -1,0 +1,8 @@
+{
+  "expo": {
+    "name": "EventHub",
+    "slug": "eventhub",
+    "scheme": "eventhub",
+    "platforms": ["ios","android","web"]
+  }
+}

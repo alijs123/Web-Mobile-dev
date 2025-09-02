@@ -1,0 +1,51 @@
+openapi: 3.0.3
+info:
+  title: EventHub API
+  version: 0.1.0
+servers:
+  - url: http://localhost:4000
+paths:
+  /health:
+    get:
+      summary: Health check
+      responses:
+        '200':
+          description: OK
+  /api/auth/login:
+    post:
+      summary: Login with email + password
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              properties:
+                email: { type: string, format: email }
+                password: { type: string }
+              required: [email, password]
+      responses:
+        '200':
+          description: JWT token
+  /api/events:
+    get:
+      summary: List events
+      responses:
+        '200':
+          description: list
+    post:
+      summary: Create event
+      responses:
+        '201':
+          description: created
+  /api/tickets/{id}/checkin:
+    post:
+      summary: Mark a ticket as used (check-in)
+      parameters:
+        - in: path
+          name: id
+          required: true
+          schema: { type: string, format: uuid }
+      responses:
+        '200':
+          description: checked in

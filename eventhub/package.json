@@ -1,0 +1,13 @@
+{
+  "name": "eventhub-monorepo",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend",
+    "mobile"
+  ],
+  "scripts": {
+    "test": "echo \"Run workspace tests\"",
+    "lint": "echo \"Run workspace lint\""
+  }
+}
